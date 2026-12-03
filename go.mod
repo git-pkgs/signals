@@ -9,7 +9,7 @@ require (
 	github.com/git-pkgs/certs v0.1.1-0.20261104093717-2e1d0e2e0f63
 	github.com/git-pkgs/changelog v0.2.2-0.20261109091041-6b24a521bafa
 	github.com/git-pkgs/cwe v0.1.2-0.20261102114243-2d9276da42a5
-	github.com/git-pkgs/gitignore v1.3.1-0.20261108194038-d09d5ccc19b9
+	github.com/git-pkgs/gitignore v1.4.0
 	github.com/git-pkgs/history v0.2.0
 	github.com/git-pkgs/integrity v0.2.0
 	github.com/git-pkgs/languages v0.1.0
