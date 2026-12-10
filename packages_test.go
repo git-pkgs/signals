@@ -121,7 +121,7 @@ func TestPackageFileSignalsFindsNPMRCProvenance(t *testing.T) {
 	if signal.Value != packageProvenanceEnabled {
 		t.Fatalf("provenance signal = %#v", signal)
 	}
-	findPackageSignal(t, signals, checkPackageFile, "supplement", packagingNameNPM)
+	findPackageSignal(t, signals, checkPackageFile, "config", packagingNameNPM)
 }
 
 func TestRemovePackageSignalsKeepsWorkflowProvenance(t *testing.T) {
