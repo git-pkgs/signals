@@ -20,7 +20,7 @@ require (
 	github.com/git-pkgs/manifests v0.14.0
 	github.com/git-pkgs/reuse v0.2.0
 	github.com/git-pkgs/roles v0.1.4
-	github.com/git-pkgs/sarif v0.1.4-0.20261108212606-7e62951486f6
+	github.com/git-pkgs/sarif v0.2.0
 	github.com/git-pkgs/sbom v0.2.0
 	github.com/git-pkgs/secrets v0.2.1-0.20261107154440-a977b8886af8
 	github.com/git-pkgs/skills v0.2.2
@@ -77,6 +77,6 @@ require (
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/exp v0.0.0-20261106112924-d498a4c2cc9a // indirect
-	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
