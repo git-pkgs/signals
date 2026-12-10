@@ -23,7 +23,7 @@ require (
 	github.com/git-pkgs/sarif v0.1.4-0.20261108212606-7e62951486f6
 	github.com/git-pkgs/sbom v0.2.0
 	github.com/git-pkgs/secrets v0.2.1-0.20261107154440-a977b8886af8
-	github.com/git-pkgs/skills v0.2.1
+	github.com/git-pkgs/skills v0.2.2
 	github.com/git-pkgs/spdx v0.3.6
 	github.com/git-pkgs/vers v0.7.2
 	github.com/go-git/go-git/v6 v6.0.0-beta.1
