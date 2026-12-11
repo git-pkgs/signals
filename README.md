@@ -21,7 +21,7 @@ Some security state exists only on the hosting service or in an external dataset
 
 ## Install
 
-The project requires Go 1.27.3 or later. Install the latest version with:
+Install the latest version with:
 
 ```bash
 go install github.com/git-pkgs/signals@latest

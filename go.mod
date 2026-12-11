@@ -1,6 +1,6 @@
 module github.com/git-pkgs/signals
 
-go 1.27.3
+go 1.27.5
 
 require (
 	actionlint.kjanat.dev v1.17.1
