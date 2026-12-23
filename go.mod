@@ -5,27 +5,27 @@ go 1.27.5
 require (
 	actionlint.kjanat.dev v1.17.1
 	github.com/git-pkgs/attestation v0.2.0
-	github.com/git-pkgs/brief v0.16.0
+	github.com/git-pkgs/brief v0.17.0
 	github.com/git-pkgs/certs v0.1.1
 	github.com/git-pkgs/changelog v0.3.0
-	github.com/git-pkgs/cwe v0.1.2-0.20261102114243-2d9276da42a5
-	github.com/git-pkgs/gitignore v1.4.0
+	github.com/git-pkgs/cwe v0.1.2
+	github.com/git-pkgs/gitignore v1.4.1
 	github.com/git-pkgs/history v0.2.0
-	github.com/git-pkgs/integrity v0.2.0
-	github.com/git-pkgs/languages v0.1.0
-	github.com/git-pkgs/licenses v0.10.1-0.20261107154534-00c5bf03ade8
-	github.com/git-pkgs/magic v0.6.0
+	github.com/git-pkgs/integrity v0.2.1
+	github.com/git-pkgs/languages v0.1.1
+	github.com/git-pkgs/licenses v0.11.0
+	github.com/git-pkgs/magic v0.7.0
 	github.com/git-pkgs/mailmap v0.1.1
 	github.com/git-pkgs/managers v0.14.0
-	github.com/git-pkgs/manifests v0.15.0
-	github.com/git-pkgs/reuse v0.2.0
+	github.com/git-pkgs/manifests v0.17.0
+	github.com/git-pkgs/reuse v0.2.1
 	github.com/git-pkgs/roles v0.1.4
-	github.com/git-pkgs/sarif v0.2.0
-	github.com/git-pkgs/sbom v0.2.0
-	github.com/git-pkgs/secrets v0.2.1-0.20261107154440-a977b8886af8
+	github.com/git-pkgs/sarif v0.2.1
+	github.com/git-pkgs/sbom v0.2.1
+	github.com/git-pkgs/secrets v0.3.0
 	github.com/git-pkgs/skills v0.2.2
-	github.com/git-pkgs/spdx v0.3.7
-	github.com/git-pkgs/vers v0.7.2
+	github.com/git-pkgs/spdx v0.3.8
+	github.com/git-pkgs/vers v0.8.0
 	github.com/go-git/go-git/v6 v6.0.0-beta.2
 	github.com/tidwall/jsonc v0.3.4
 	github.com/titanous/json5 v1.0.0
@@ -38,21 +38,21 @@ require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/ProtonMail/go-crypto v1.5.2 // indirect
-	github.com/bazelbuild/buildtools v0.0.0-20260904073137-eaa4d125b423 // indirect
-	github.com/bmatcuk/doublestar/v4 v4.10.4 // indirect
+	github.com/bazel-contrib/buildtools/v10 v10.2.0 // indirect
+	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
 	github.com/dlclark/regexp2 v1.12.0 // indirect
 	github.com/emirpasic/gods v1.18.1 // indirect
-	github.com/expr-lang/expr v1.17.8 // indirect
+	github.com/expr-lang/expr v1.18.2 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/flier/gohs v1.2.3 // indirect
-	github.com/git-pkgs/archives v0.11.0 // indirect
-	github.com/git-pkgs/bibtex v0.1.0 // indirect
-	github.com/git-pkgs/citation v0.1.0 // indirect
+	github.com/git-pkgs/archives v0.14.0 // indirect
+	github.com/git-pkgs/bibtex v0.1.1 // indirect
+	github.com/git-pkgs/citation v0.1.1 // indirect
 	github.com/git-pkgs/codemeta v0.3.0 // indirect
-	github.com/git-pkgs/pom v0.1.9 // indirect
-	github.com/git-pkgs/purl v0.2.1 // indirect
+	github.com/git-pkgs/pom v0.1.11 // indirect
+	github.com/git-pkgs/purl v0.3.1 // indirect
 	github.com/git-pkgs/scan v0.1.1 // indirect
 	github.com/github/go-spdx/v2 v2.8.0 // indirect
 	github.com/go-git/gcfg/v2 v2.0.3 // indirect
@@ -60,7 +60,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/go-version v1.9.0 // indirect
 	github.com/kevinburke/ssh_config v1.6.0 // indirect
-	github.com/klauspost/compress v1.20.4 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mattn/go-runewidth v0.0.31 // indirect
@@ -73,7 +73,7 @@ require (
 	github.com/rrethy/ahocorasick v1.0.0 // indirect
 	github.com/rs/zerolog v1.35.1 // indirect
 	github.com/sergi/go-diff v1.4.5 // indirect
-	github.com/ulikunitz/xz v0.5.17 // indirect
+	github.com/ulikunitz/xz v0.5.18 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20261106112924-d498a4c2cc9a // indirect
