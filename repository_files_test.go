@@ -398,7 +398,7 @@ func TestRepositoryFileSignalsSummarizesSARIF(t *testing.T) {
 		{Check: checkSARIF, Kind: "rule", Name: "js/sql-injection", Value: "1", Path: testSARIFPath},
 		{Check: checkSARIF, Kind: "rule", Name: "js/xss", Value: "1", Path: testSARIFPath},
 		{Check: checkSARIF, Kind: "taxon", Name: "CWE-79", Value: "1", Path: testSARIFPath},
-		{Check: checkSARIF, Kind: "weakness", Name: "CWE-79", Value: "count=1; name=Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'); category=CWE-1409", Path: testSARIFPath},
+		{Check: checkSARIF, Kind: "weakness", Name: "CWE-79", Value: "count=1; name=Improper Neutralization of Input During Web Page Generation; category=CWE-1409", Path: testSARIFPath},
 		{Check: checkSARIF, Kind: "weakness-category", Name: "CWE-1409", Value: "count=1; name=Injection", Path: testSARIFPath},
 		{Check: checkSARIF, Kind: "suppression", Name: "inSource/accepted", Value: "1", Path: testSARIFPath},
 	} {
